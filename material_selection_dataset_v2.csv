@@ -1,0 +1,9 @@
+Material,Family,Condition,Yield_Strength_MPa,Density_g_cm3,Hardness_HB,Relative_Cost_Rating_1_10
+Aluminum 6061-T6,Aluminum alloy,T6,276,2.7,95,4
+Aluminum 7075-T6,Aluminum alloy,T6,503,2.81,150,5
+Stainless Steel 304,Stainless steel,Annealed,205,8.0,201,6
+AISI 1045 Steel,Carbon steel,Cold drawn,530,7.85,179,2
+Copper C11000,Copper,Hard-worked representative,310,8.89,95,7
+Brass C36000,Copper-zinc alloy,Representative condition,155,8.49,95,6
+Titanium Ti-6Al-4V Grade 5,Titanium alloy,Solution treated and aged,1100,4.43,379,10
+Magnesium AZ31B,Magnesium alloy,Annealed,150,1.77,56,5
